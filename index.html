@@ -4,10 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JS Rock-Paper-Scissors</title>
+    <title>Rock Paper Scissors</title>
 </head>
 
 <body>
+    <h1>Rock • Paper • Scissors</h1>
+
+    <div class="buttons">
+        <button data-choice="rock">Rock</button>
+        <button data-choice="paper">Paper</button>
+        <button data-choice="scissors">Scissors</button>
+    </div>
+
+    <!-- Results UI -->
+    <div class="results">
+        <p id="round-result">Click a button to start!</p>
+        <p id="score">Score &mdash; You: 0 | Computer: 0</p>
+        <p id="winner"></p>
+    </div>
+
     <script src="script.js"></script>
 </body>
 
